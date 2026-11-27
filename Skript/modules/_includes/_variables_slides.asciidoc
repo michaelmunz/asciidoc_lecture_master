@@ -14,7 +14,12 @@
 :revealjs_navigationMode: default
 :revealjs_theme: white
 :source-highlighter: highlight.js
-:highlightjs-theme: ../../../reveal.js/plugin/highlight/atom-one-dark.css
+// eigenes dunkles Theme im Stil von VS Code Dark+, passend fuer Python, HTML, CSS, Jinja ...
+:highlightjs-theme: ../templates/hljs-theme-munz.css
+// zusaetzliche Sprachen, die nicht im highlight.js-Standardpaket enthalten sind (django = Jinja-Templates)
+:highlightjs-languages: django
+// neuere highlight.js-Version: 10.7.3 (Default) faerbt bei %linenums falsch (Kommentar "laeuft weiter")
+:highlightjsdir: https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0
 :icons: font
 :icon-set: fas
 :revealjs_transition: slide

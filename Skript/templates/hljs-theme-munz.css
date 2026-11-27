@@ -1,0 +1,134 @@
+/* =========================================================
+   highlight.js-Theme für die Vorlesungsfolien
+   Dunkles Schema im Stil von VS Code "Dark+" (Default Dark Modern),
+   damit der Code auf den Folien so aussieht wie in der VS-Code-Umgebung.
+   Funktioniert für Python, HTML/XML, CSS, JavaScript, JSON, SQL, Jinja, Bash.
+   Eingebunden über :highlightjs-theme: in _variables_slides.asciidoc
+   ========================================================= */
+
+.hljs {
+  display: block;
+  overflow-x: auto;
+  color: #D4D4D4;
+  background: #1E1E1E;
+}
+
+/* Kommentare */
+.hljs-comment,
+.hljs-quote {
+  color: #6A9955;
+  font-style: italic;
+}
+
+/* Schlüsselwörter: def, class, import, True/False/None */
+.hljs-keyword,
+.hljs-literal,
+.hljs-selector-tag,
+.hljs-doctag {
+  color: #569CD6;
+}
+
+/* Strings */
+.hljs-string,
+.hljs-regexp,
+.hljs-meta .hljs-string {
+  color: #CE9178;
+}
+
+/* Zahlen */
+.hljs-number {
+  color: #B5CEA8;
+}
+
+/* Funktions-/Methodennamen, Dekoratoren */
+.hljs-title,
+.hljs-title.function_,
+.hljs-section {
+  color: #DCDCAA;
+}
+
+/* Klassen, Typen, eingebaute Funktionen */
+.hljs-built_in,
+.hljs-type,
+.hljs-class .hljs-title,
+.hljs-title.class_ {
+  color: #4EC9B0;
+}
+
+/* Variablen, Parameter, HTML-Attributnamen */
+.hljs-variable,
+.hljs-params,
+.hljs-attr,
+.hljs-attribute,
+.hljs-template-variable {
+  color: #9CDCFE;
+}
+
+/* Dekoratoren (@app.route), Präprozessor, Jinja-Tags {% %} */
+.hljs-meta,
+.hljs-meta .hljs-keyword,
+.hljs-template-tag {
+  color: #C586C0;
+}
+
+/* HTML: Tag-Namen blau, spitze Klammern grau */
+.hljs-tag {
+  color: #808080;
+}
+
+.hljs-tag .hljs-name,
+.hljs-name {
+  color: #569CD6;
+}
+
+.hljs-tag .hljs-attr {
+  color: #9CDCFE;
+}
+
+.hljs-tag .hljs-string {
+  color: #CE9178;
+}
+
+/* CSS-Selektoren */
+.hljs-selector-id,
+.hljs-selector-class {
+  color: #D7BA7D;
+}
+
+.hljs-selector-attr,
+.hljs-selector-pseudo {
+  color: #D7BA7D;
+}
+
+/* f-String-Ersetzungen {..}, Symbole */
+.hljs-subst,
+.hljs-symbol,
+.hljs-bullet {
+  color: #D4D4D4;
+}
+
+.hljs-addition {
+  color: #B5CEA8;
+}
+
+.hljs-deletion {
+  color: #CE9178;
+}
+
+.hljs-link {
+  color: #569CD6;
+  text-decoration: underline;
+}
+
+.hljs-emphasis {
+  font-style: italic;
+}
+
+.hljs-strong {
+  font-weight: bold;
+}
+
+/* Zeilennummern (%linenums) */
+.hljs-ln-numbers {
+  color: #858585;
+}
